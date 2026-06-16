@@ -1,0 +1,40 @@
+{
+  "name": "reasonsplit",
+  "version": "1.0.0",
+  "description": "Split reasoning-model output into chain-of-thought and final answer. Handles <think>/<thinking> tags, multiple/nested blocks, truncated streams, and missing opening tags. Zero dependencies.",
+  "type": "module",
+  "main": "src/index.js",
+  "exports": {
+    ".": "./src/index.js"
+  },
+  "bin": {
+    "reasonsplit": "src/cli.js"
+  },
+  "files": [
+    "src"
+  ],
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": [
+    "llm",
+    "reasoning",
+    "chain-of-thought",
+    "deepseek",
+    "think-tags",
+    "thinking",
+    "reasoning-model",
+    "cli",
+    "ai",
+    "zero-dependency"
+  ],
+  "author": "Ayubjon",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Ayubjon/reasonsplit.git"
+  }
+}
